@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>智慧居家跌倒監控</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main><header><div><small>HOME SAFETY / MONITORING</small><h1>智慧居家跌倒監控</h1></div><span id="online" class="pill">連線中</span></header>
+<meta name="csrf-token" content="{{ csrf }}"><div id="warning" role="alert" hidden></div>
+<section class="panel"><h3>即時攝影機 <button id="fullscreen" type="button">全螢幕</button></h3><div id="videoBox"><img id="liveVideo" alt="即時監控畫面" hidden><p id="videoStatus">等待 AI 影像</p></div><p class="muted">即時影像含骨架，不保存歷史影像；請勿公開此網頁。</p></section>
+<section class="panel"><h3>警報控制</h3><button id="ack" disabled>確認人員安全並解除警報</button><p id="ackStatus" role="status">只有 AI 在線且警報已鎖定時可操作。</p></section>
+<section class="cards"><article><small>跌倒監控狀態</small><h2 id="state">—</h2><p id="alarm">—</p></article><article><small>人體姿態</small><h2 id="posture">—</h2><p id="confidence">—</p></article><article><small>歷史事件（正式）</small><h2 id="total">—</h2><p id="pending">—</p></article><article><small>資料更新</small><h2 id="age">—</h2><p id="session">—</p></article></section>
+<section class="panel"><h3>即時跌倒分數</h3><p class="legend">原始分數（藍） · EMA（綠） · 門檻 0.30（紅）</p><canvas id="chart" width="900" height="250"></canvas></section>
+<section class="panel"><h3>系統服務</h3><div id="services">—</div><p class="muted">Arduino 顯示的是序列埠寫入成功，不代表板端回覆。LINE 已設定不代表訊息已送達。本地仍可按 A 解除。</p></section>
+<section class="panel"><h3>歷史事件 <a href="/history.csv">匯出 CSV</a></h3><div class="scroll"><table><thead><tr><th>時間</th><th>事件</th><th>分數</th><th>姿態</th><th>狀態</th><th>LINE API</th></tr></thead><tbody id="events"></tbody></table></div><p class="muted">舊紀錄時間依資料夾推估（含準備時間誤差），新事件使用監控服務接收時間。</p></section>
+<section class="panel"><h3>每日事件數</h3><div id="days"></div></section>
+<footer>期末專題原型 · 非經驗證的緊急醫療警報系統</footer></main><script src="/static/dashboard.js"></script></body></html>

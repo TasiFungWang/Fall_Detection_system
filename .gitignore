@@ -1,0 +1,17 @@
+.env
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+data/
+
+.env
+**/.env
+**/__pycache__/
+monitoring/data/
+monitoring/.launcher/
+monitoring/demo_outputs/
+integrated_ab_outputs/
+**/latest.jpg
+**/*.tmp

@@ -1,0 +1,15 @@
+{
+  "config_id": 1,
+  "config": {
+    "threshold": 0.25,
+    "tau": 0.0,
+    "confirm": 0.1,
+    "fast_threshold": null,
+    "fast_confirm": 0.0,
+    "motion_penalty": 0.0
+  },
+  "development_only": true,
+  "selection_group": "P01",
+  "cue_seconds": 5,
+  "tracking_changed": false
+}

@@ -1,0 +1,737 @@
+{
+  "labels": [
+    "standing",
+    "walking",
+    "sitting",
+    "bending",
+    "squatting",
+    "lying"
+  ],
+  "selected": "ET_bal",
+  "metrics": {
+    "ET_base": {
+      "accuracy": 0.85,
+      "valid_accuracy": 0.864406779661017,
+      "macro_f1": 0.8793820558526441,
+      "coverage": 0.9833333333333333,
+      "folds": {
+        "P01": {
+          "accuracy": 0.8666666666666667,
+          "macro_f1": 0.887962962962963,
+          "n": 30
+        },
+        "P02": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.8769063180827886,
+          "n": 30
+        }
+      },
+      "report": {
+        "standing": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "walking": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 8.0
+        },
+        "sitting": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "bending": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "squatting": {
+          "precision": 0.7,
+          "recall": 0.875,
+          "f1-score": 0.7777777777777778,
+          "support": 8.0
+        },
+        "lying": {
+          "precision": 0.9230769230769231,
+          "recall": 0.6,
+          "f1-score": 0.7272727272727273,
+          "support": 20.0
+        },
+        "micro avg": {
+          "precision": 0.864406779661017,
+          "recall": 0.85,
+          "f1-score": 0.8571428571428571,
+          "support": 60.0
+        },
+        "macro avg": {
+          "precision": 0.8668091168091169,
+          "recall": 0.9125,
+          "f1-score": 0.8793820558526441,
+          "support": 60.0
+        },
+        "weighted avg": {
+          "precision": 0.878062678062678,
+          "recall": 0.85,
+          "f1-score": 0.8489601901366607,
+          "support": 60.0
+        }
+      },
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          3,
+          12,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "ET_bal": {
+      "accuracy": 0.8666666666666667,
+      "valid_accuracy": 0.8813559322033898,
+      "macro_f1": 0.8943355119825708,
+      "coverage": 0.9833333333333333,
+      "folds": {
+        "P01": {
+          "accuracy": 0.9,
+          "macro_f1": 0.915032679738562,
+          "n": 30
+        },
+        "P02": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.8769063180827886,
+          "n": 30
+        }
+      },
+      "report": {
+        "standing": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "walking": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "sitting": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "bending": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "squatting": {
+          "precision": 0.7,
+          "recall": 0.875,
+          "f1-score": 0.7777777777777778,
+          "support": 8.0
+        },
+        "lying": {
+          "precision": 0.9285714285714286,
+          "recall": 0.65,
+          "f1-score": 0.7647058823529411,
+          "support": 20.0
+        },
+        "micro avg": {
+          "precision": 0.8813559322033898,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8739495798319328,
+          "support": 60.0
+        },
+        "macro avg": {
+          "precision": 0.8825396825396825,
+          "recall": 0.9208333333333334,
+          "f1-score": 0.8943355119825708,
+          "support": 60.0
+        },
+        "weighted avg": {
+          "precision": 0.8917460317460317,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8684095860566449,
+          "support": 60.0
+        }
+      },
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          3,
+          13,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "RF_bal": {
+      "accuracy": 0.7666666666666667,
+      "valid_accuracy": 0.7796610169491526,
+      "macro_f1": 0.7794577426930368,
+      "coverage": 0.9833333333333333,
+      "folds": {
+        "P01": {
+          "accuracy": 0.9,
+          "macro_f1": 0.9074074074074074,
+          "n": 30
+        },
+        "P02": {
+          "accuracy": 0.6333333333333333,
+          "macro_f1": 0.6229344729344729,
+          "n": 30
+        }
+      },
+      "report": {
+        "standing": {
+          "precision": 0.8333333333333334,
+          "recall": 0.625,
+          "f1-score": 0.7142857142857143,
+          "support": 8.0
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 8.0
+        },
+        "sitting": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "bending": {
+          "precision": 0.5,
+          "recall": 0.875,
+          "f1-score": 0.6363636363636364,
+          "support": 8.0
+        },
+        "squatting": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1-score": 0.75,
+          "support": 8.0
+        },
+        "lying": {
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1-score": 0.7777777777777778,
+          "support": 20.0
+        },
+        "micro avg": {
+          "precision": 0.7796610169491526,
+          "recall": 0.7666666666666667,
+          "f1-score": 0.773109243697479,
+          "support": 60.0
+        },
+        "macro avg": {
+          "precision": 0.8078703703703703,
+          "recall": 0.7833333333333333,
+          "f1-score": 0.7794577426930368,
+          "support": 60.0
+        },
+        "weighted avg": {
+          "precision": 0.8212962962962963,
+          "recall": 0.7666666666666667,
+          "f1-score": 0.7791217497099849,
+          "support": 60.0
+        }
+      },
+      "confusion": [
+        [
+          5,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          2,
+          14,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "SVM": {
+      "accuracy": 0.8,
+      "valid_accuracy": 0.8135593220338984,
+      "macro_f1": 0.806814645049939,
+      "coverage": 0.9833333333333333,
+      "folds": {
+        "P01": {
+          "accuracy": 0.8,
+          "macro_f1": 0.7246031746031746,
+          "n": 30
+        },
+        "P02": {
+          "accuracy": 0.8,
+          "macro_f1": 0.8362433862433862,
+          "n": 30
+        }
+      },
+      "report": {
+        "standing": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 8.0
+        },
+        "walking": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "sitting": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 8.0
+        },
+        "bending": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 8.0
+        },
+        "squatting": {
+          "precision": 0.8333333333333334,
+          "recall": 0.625,
+          "f1-score": 0.7142857142857143,
+          "support": 8.0
+        },
+        "lying": {
+          "precision": 0.7083333333333334,
+          "recall": 0.85,
+          "f1-score": 0.7727272727272727,
+          "support": 20.0
+        },
+        "micro avg": {
+          "precision": 0.8135593220338984,
+          "recall": 0.8,
+          "f1-score": 0.8067226890756303,
+          "support": 60.0
+        },
+        "macro avg": {
+          "precision": 0.8717592592592592,
+          "recall": 0.7875,
+          "f1-score": 0.806814645049939,
+          "support": 60.0
+        },
+        "weighted avg": {
+          "precision": 0.8390740740740742,
+          "recall": 0.8,
+          "f1-score": 0.7999971705854059,
+          "support": 60.0
+        }
+      },
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          6,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          4,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          17,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "ET_tuned": {
+      "accuracy": 0.8666666666666667,
+      "valid_accuracy": 0.8813559322033898,
+      "macro_f1": 0.8875861155272919,
+      "coverage": 0.9833333333333333,
+      "folds": {
+        "P01": {
+          "accuracy": 0.9333333333333333,
+          "macro_f1": 0.9310428849902536,
+          "n": 30
+        },
+        "P02": {
+          "accuracy": 0.8,
+          "macro_f1": 0.8465608465608466,
+          "n": 30
+        }
+      },
+      "report": {
+        "standing": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1-score": 0.875,
+          "support": 8.0
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "sitting": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "bending": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1-score": 0.875,
+          "support": 8.0
+        },
+        "squatting": {
+          "precision": 0.7777777777777778,
+          "recall": 0.875,
+          "f1-score": 0.8235294117647058,
+          "support": 8.0
+        },
+        "lying": {
+          "precision": 0.8823529411764706,
+          "recall": 0.75,
+          "f1-score": 0.8108108108108109,
+          "support": 20.0
+        },
+        "micro avg": {
+          "precision": 0.8813559322033898,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8739495798319328,
+          "support": 60.0
+        },
+        "macro avg": {
+          "precision": 0.8831699346405228,
+          "recall": 0.8958333333333334,
+          "f1-score": 0.8875861155272919,
+          "support": 60.0
+        },
+        "weighted avg": {
+          "precision": 0.8830065359477125,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8722310545839957,
+          "support": 60.0
+        }
+      },
+      "confusion": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2,
+          15,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "rejection": [
+    {
+      "threshold": 0.0,
+      "coverage": 0.9833333333333333,
+      "accuracy_all": 0.8666666666666667,
+      "accuracy_covered": 0.8813559322033898
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.8,
+      "accuracy_all": 0.7666666666666667,
+      "accuracy_covered": 0.9583333333333334
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.6166666666666667,
+      "accuracy_all": 0.5833333333333334,
+      "accuracy_covered": 0.9459459459459459
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.43333333333333335,
+      "accuracy_all": 0.4,
+      "accuracy_covered": 0.9230769230769231
+    }
+  ],
+  "development_only": true,
+  "feature_count": 2979,
+  "expected_clips": 60
+}

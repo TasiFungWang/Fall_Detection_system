@@ -1,0 +1,21 @@
+{
+  "checkpoint": "C:\\Users\\vitas\\Desktop\\python\\fall_detection2\\models\\joint9_D.pth",
+  "weights": "C:\\Users\\vitas\\Desktop\\python\\fall_detection2\\yolo11n-pose.pt",
+  "device": "cuda",
+  "params": {
+    "threshold": 0.30000000000000004,
+    "confirm_s": 0.2,
+    "tau": 0.0,
+    "bonus": 0.0
+  },
+  "variants": [
+    "baseline",
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "roi": null,
+  "excluded_label": "slow_collapse_sim",
+  "development_only": true
+}

@@ -1,0 +1,514 @@
+[
+  {
+    "clip": "activity\\P01\\front\\S01\\kneeling\\20261209_194053_668611_7c7ad8",
+    "label": "kneeling",
+    "person": "P01",
+    "accepted": 41,
+    "eligible": 41,
+    "status": "ok"
+  },
+  {
+    "clip": "activity\\P01\\front\\S01\\prone_lying\\20261209_194013_093601_f43b1a",
+    "label": "prone_lying",
+    "person": "P01",
+    "accepted": 2,
+    "eligible": 41,
+    "status": "ok"
+  },
+  {
+    "clip": "activity\\P01\\side\\S01\\kneeling\\20261209_194403_620559_a91a8a",
+    "label": "kneeling",
+    "person": "P01",
+    "accepted": 41,
+    "eligible": 41,
+    "status": "ok"
+  },
+  {
+    "clip": "activity\\P01\\side\\S01\\prone_lying\\20261209_194347_095034_a083b2",
+    "label": "prone_lying",
+    "person": "P01",
+    "accepted": 43,
+    "eligible": 43,
+    "status": "ok"
+  },
+  {
+    "clip": "activity\\P02\\front\\S01\\kneeling\\20261209_194712_220746_8720a5",
+    "label": "kneeling",
+    "person": "P02",
+    "accepted": 41,
+    "eligible": 41,
+    "status": "ok"
+  },
+  {
+    "clip": "activity\\P02\\front\\S01\\prone_lying\\20261209_194655_942466_365f3a",
+    "label": "prone_lying",
+    "person": "P02",
+    "accepted": 0,
+    "eligible": 15,
+    "status": "ok"
+  },
+  {
+    "clip": "activity\\P02\\side\\S01\\kneeling\\20261209_194946_636952_2f32ae",
+    "label": "kneeling",
+    "person": "P02",
+    "accepted": 40,
+    "eligible": 40,
+    "status": "ok"
+  },
+  {
+    "clip": "activity\\P02\\side\\S01\\prone_lying\\20261209_194927_771058_b609dc",
+    "label": "prone_lying",
+    "person": "P02",
+    "accepted": 10,
+    "eligible": 26,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S01\\bending\\20261209_183124_205326_699d27",
+    "label": "bending",
+    "person": "P01",
+    "accepted": 73,
+    "eligible": 73,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S01\\side_lying\\20261209_183249_039047_66776b",
+    "label": "side_lying",
+    "person": "P01",
+    "accepted": 57,
+    "eligible": 63,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S01\\sitting\\20261209_183038_893412_cf460d",
+    "label": "sitting",
+    "person": "P01",
+    "accepted": 72,
+    "eligible": 72,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S01\\squatting\\20261209_183159_260330_f3ed0c",
+    "label": "squatting",
+    "person": "P01",
+    "accepted": 73,
+    "eligible": 73,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S01\\standing\\20261209_182928_832320_e7c956",
+    "label": "standing",
+    "person": "P01",
+    "accepted": 71,
+    "eligible": 71,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S01\\supine_lying\\20261209_183325_236790_27d626",
+    "label": "supine_lying",
+    "person": "P01",
+    "accepted": 22,
+    "eligible": 60,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S01\\walking\\20261209_183012_766071_de9fd7",
+    "label": "walking",
+    "person": "P01",
+    "accepted": 72,
+    "eligible": 72,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S02\\bending\\20261209_184148_697403_5c347f",
+    "label": "bending",
+    "person": "P01",
+    "accepted": 72,
+    "eligible": 72,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S02\\side_lying\\20261209_184227_802209_7e22cf",
+    "label": "side_lying",
+    "person": "P01",
+    "accepted": 52,
+    "eligible": 66,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S02\\sitting\\20261209_184129_337146_88a490",
+    "label": "sitting",
+    "person": "P01",
+    "accepted": 72,
+    "eligible": 72,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S02\\squatting\\20261209_184207_497215_910af0",
+    "label": "squatting",
+    "person": "P01",
+    "accepted": 74,
+    "eligible": 74,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S02\\standing\\20261209_184050_541325_725976",
+    "label": "standing",
+    "person": "P01",
+    "accepted": 71,
+    "eligible": 71,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S02\\supine_lying\\20261209_184252_181522_efb9f5",
+    "label": "supine_lying",
+    "person": "P01",
+    "accepted": 64,
+    "eligible": 71,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\front\\S02\\walking\\20261209_184108_137637_cbd4bb",
+    "label": "walking",
+    "person": "P01",
+    "accepted": 72,
+    "eligible": 72,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S01\\bending\\20261209_190421_627195_852078",
+    "label": "bending",
+    "person": "P01",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S01\\side_lying\\20261209_190509_081424_10efdf",
+    "label": "side_lying",
+    "person": "P01",
+    "accepted": 41,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S01\\sitting\\20261209_190401_160398_32087e",
+    "label": "sitting",
+    "person": "P01",
+    "accepted": 47,
+    "eligible": 47,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S01\\squatting\\20261209_190437_288073_69eb33",
+    "label": "squatting",
+    "person": "P01",
+    "accepted": 47,
+    "eligible": 47,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S01\\standing\\20261209_190321_753182_9d0692",
+    "label": "standing",
+    "person": "P01",
+    "accepted": 47,
+    "eligible": 47,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S01\\supine_lying\\20261209_190530_029922_689154",
+    "label": "supine_lying",
+    "person": "P01",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S01\\walking\\20261209_190344_123044_0e0729",
+    "label": "walking",
+    "person": "P01",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S02\\bending\\20261209_191018_899340_e1a319",
+    "label": "bending",
+    "person": "P01",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S02\\side_lying\\20261209_191053_832867_2ba8f3",
+    "label": "side_lying",
+    "person": "P01",
+    "accepted": 41,
+    "eligible": 44,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S02\\sitting\\20261209_191001_330940_651a8e",
+    "label": "sitting",
+    "person": "P01",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S02\\squatting\\20261209_191035_698364_4aafb5",
+    "label": "squatting",
+    "person": "P01",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S02\\standing\\20261209_190901_906845_bc708b",
+    "label": "standing",
+    "person": "P01",
+    "accepted": 45,
+    "eligible": 45,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S02\\supine_lying\\20261209_191111_635154_fda2e6",
+    "label": "supine_lying",
+    "person": "P01",
+    "accepted": 45,
+    "eligible": 45,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P01\\side\\S02\\walking\\20261209_190942_708089_4a8473",
+    "label": "walking",
+    "person": "P01",
+    "accepted": 47,
+    "eligible": 47,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S01\\bending\\20261209_184749_752225_85ab3c",
+    "label": "bending",
+    "person": "P02",
+    "accepted": 72,
+    "eligible": 72,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S01\\side_lying\\20261209_184830_953027_65de0f",
+    "label": "side_lying",
+    "person": "P02",
+    "accepted": 73,
+    "eligible": 73,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S01\\sitting\\20261209_184719_564131_c9de85",
+    "label": "sitting",
+    "person": "P02",
+    "accepted": 72,
+    "eligible": 72,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S01\\squatting\\20261209_184809_466002_f7dca9",
+    "label": "squatting",
+    "person": "P02",
+    "accepted": 73,
+    "eligible": 73,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S01\\standing\\20261209_184628_456987_84b82c",
+    "label": "standing",
+    "person": "P02",
+    "accepted": 72,
+    "eligible": 72,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S01\\supine_lying\\20261209_184852_057481_36761e",
+    "label": "supine_lying",
+    "person": "P02",
+    "accepted": 71,
+    "eligible": 71,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S01\\walking\\20261209_184646_564836_2fa8f7",
+    "label": "walking",
+    "person": "P02",
+    "accepted": 70,
+    "eligible": 70,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S02\\bending\\20261209_185950_502385_2c41bd",
+    "label": "bending",
+    "person": "P02",
+    "accepted": 45,
+    "eligible": 45,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S02\\side_lying\\20261209_190032_608717_2b7481",
+    "label": "side_lying",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S02\\sitting\\20261209_185929_201642_740d05",
+    "label": "sitting",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S02\\squatting\\20261209_190012_803170_60e528",
+    "label": "squatting",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S02\\standing\\20261209_185832_250434_374c2b",
+    "label": "standing",
+    "person": "P02",
+    "accepted": 47,
+    "eligible": 47,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S02\\supine_lying\\20261209_190051_045029_3d06f5",
+    "label": "supine_lying",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\front\\S02\\walking\\20261209_185909_732621_78dbdf",
+    "label": "walking",
+    "person": "P02",
+    "accepted": 47,
+    "eligible": 47,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S01\\bending\\20261209_191428_233608_389cc9",
+    "label": "bending",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S01\\side_lying\\20261209_191510_376475_5c3a4a",
+    "label": "side_lying",
+    "person": "P02",
+    "accepted": 12,
+    "eligible": 40,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S01\\sitting\\20261209_191407_674104_4b5c19",
+    "label": "sitting",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S01\\squatting\\20261209_191442_264752_35ab63",
+    "label": "squatting",
+    "person": "P02",
+    "accepted": 16,
+    "eligible": 32,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S01\\standing\\20261209_191325_970299_050be3",
+    "label": "standing",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S01\\supine_lying\\20261209_191550_502821_402987",
+    "label": "supine_lying",
+    "person": "P02",
+    "accepted": 26,
+    "eligible": 38,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S01\\walking\\20261209_191347_200013_889932",
+    "label": "walking",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S02\\bending\\20261209_192037_286115_1768bc",
+    "label": "bending",
+    "person": "P02",
+    "accepted": 45,
+    "eligible": 45,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S02\\side_lying\\20261209_192117_557321_2834c2",
+    "label": "side_lying",
+    "person": "P02",
+    "accepted": 45,
+    "eligible": 45,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S02\\sitting\\20261209_192017_163735_79b82b",
+    "label": "sitting",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S02\\squatting\\20261209_192056_356808_b9ef74",
+    "label": "squatting",
+    "person": "P02",
+    "accepted": 44,
+    "eligible": 44,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S02\\standing\\20261209_191941_454287_beae22",
+    "label": "standing",
+    "person": "P02",
+    "accepted": 35,
+    "eligible": 42,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S02\\supine_lying\\20261209_192135_254131_c89c80",
+    "label": "supine_lying",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  },
+  {
+    "clip": "pose\\P02\\side\\S02\\walking\\20261209_191956_419768_4b1249",
+    "label": "walking",
+    "person": "P02",
+    "accepted": 46,
+    "eligible": 46,
+    "status": "ok"
+  }
+]
